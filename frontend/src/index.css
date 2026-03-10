@@ -1,0 +1,54 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-dark-900 text-slate-200;
+  }
+}
+
+@layer components {
+  /* Premium Glassmorphism Card styling */
+  .glass-panel {
+    @apply bg-white/5 backdrop-blur-lg border border-white/10 shadow-xl;
+  }
+  
+  /* Primary Button Styling */
+  .btn-primary {
+    @apply px-4 py-2 bg-brand-500 hover:bg-brand-600 text-white font-medium rounded-lg 
+           transition-all duration-200 transform hover:-translate-y-0.5 shadow-lg shadow-brand-500/25;
+  }
+  
+  /* Outline Button */
+  .btn-outline {
+    @apply px-4 py-2 bg-transparent border border-slate-600 hover:border-slate-400 text-slate-200 
+           hover:text-white font-medium rounded-lg transition-all duration-200;
+  }
+  
+  /* Interactive form inputs */
+  .input-field {
+    @apply w-full px-4 py-3 bg-dark-800/50 border border-slate-700 rounded-lg text-slate-200 
+           focus:outline-none focus:ring-2 focus:ring-brand-500/50 focus:border-brand-500 
+           transition-all placeholder:text-slate-500;
+  }
+  
+  /* Stylish Text Gradient */
+  .text-gradient {
+    @apply bg-clip-text text-transparent bg-gradient-to-r from-brand-300 to-brand-500;
+  }
+}
+
+/* Custom Scrollbar for better aesthetics */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  @apply bg-dark-900;
+}
+::-webkit-scrollbar-thumb {
+  @apply bg-slate-700 border-2 border-dark-900 rounded-full;
+}
+::-webkit-scrollbar-thumb:hover {
+  @apply bg-slate-500;
+}

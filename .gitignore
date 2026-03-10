@@ -1,0 +1,18 @@
+# User Configuration Files
+.env
+.env.example
+
+# Node modules
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# System Files
+.DS_Store
+*.log
+*.sock
+*.sock.lock
+
+# Build directories
+dist/
+build/
